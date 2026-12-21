@@ -63,6 +63,35 @@ status-website:
   logoUrl: https://palmettoguard.com/logo-400.png
   favicon: https://palmettoguard.com/logo-400.png
   theme: light
+  # Palmetto Guard brand (colors from palmettoguard.com)
+  css: |
+    :root {
+      --body-background-color: #eef3f9;
+      --body-text-color: #0f1f2e;
+      --card-background-color: #ffffff;
+      --card-border-color: #d3ddea;
+      --nav-background-color: #003366;
+      --nav-border-bottom-color: #002347;
+      --nav-current-border-bottom-color: #bfd5ea;
+      --up-border-left-color: #127a4a;
+      --tag-up-background-color: #127a4a;
+      --submit-button-background-color: #12558f;
+      --submit-button-border-color: #0d3f6d;
+      --error-button-background-color: #12558f;
+      --error-button-border-color: #0d3f6d;
+    }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    nav { background: #003366 !important; border-bottom: 1px solid #002347 !important; }
+    nav a, nav .logo div { color: #ffffff !important; }
+    nav ul a { color: #bfd5ea !important; }
+    nav ul a:hover { color: #ffffff !important; }
+    nav .logo img { background: #ffffff; border-radius: 8px; padding: 3px; }
+    main h1, main h2 { color: #0d2340; }
+    main .lead { color: #4c6172; }
+    main article { border-radius: 12px; box-shadow: 0 1px 2px rgba(13,35,64,.05), 0 6px 20px -12px rgba(13,35,64,.2); }
+    main a { color: #12558f; }
+    footer { background: #003366; color: #bfd5ea; opacity: 1 !important; margin-top: 3rem; padding: 1.25rem 0; }
+    footer a { color: #ffffff; }
   navbar:
     - title: Status
       href: /
@@ -70,3 +99,7 @@ status-website:
       href: https://palmettoguard.com
     - title: Documentation
       href: https://palmettoguard.com/docs/
+
+# Replaces the "This page is open source, powered by Upptime" footer.
+i18n:
+  footer: "© 2026 Palmetto Guard LLC · [palmettoguard.com](https://palmettoguard.com)"
