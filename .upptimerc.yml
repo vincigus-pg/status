@@ -28,6 +28,7 @@ sites:
     slug: website
     maxResponseTime: 3000
     url: https://palmettoguard.com
+    icon: https://palmettoguard.com/logo-400.png
 
   - name: Sign-in & Accounts
     slug: sign-in
@@ -61,11 +62,12 @@ sites:
     slug: docs
     maxResponseTime: 3000
     url: https://palmettoguard.com/docs/
+    icon: https://palmettoguard.com/logo-400.png
 
 status-website:
   cname: status.palmettoguard.com
   name: Palmetto Guard Status
-  introTitle: "Palmetto Guard system status"
+  introTitle: "Palmetto Guard System Status"
   introMessage: Live status of the services behind the Palmetto Guard apps, checked automatically every few minutes. Planned maintenance is posted here in advance. For help, use the Contact link above.
   logoUrl: https://palmettoguard.com/logo-400.png
   favicon: https://palmettoguard.com/logo-400.png
