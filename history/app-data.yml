@@ -1,7 +1,7 @@
 url: $SUPABASE_URL/rest/v1/rpc/status_health
 status: up
 code: 200
-responseTime: 143
-lastUpdated: 2026-12-21T05:25:02.519Z
+responseTime: 258
+lastUpdated: 2026-12-21T05:31:52.431Z
 startTime: 2026-12-21T02:59:11.588Z
 generator: Upptime <https://github.com/upptime/upptime>
