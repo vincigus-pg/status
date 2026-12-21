@@ -30,22 +30,26 @@ sites:
   - name: Sign-in & Accounts
     slug: sign-in
     url: $SUPABASE_URL/auth/v1/health
+    icon: https://palmettoguard.com/logo-400.png
     headers:
       - "apikey: $SUPABASE_KEY"
 
   - name: App Data
     slug: app-data
     url: $SUPABASE_URL/rest/v1/rpc/status_health
+    icon: https://palmettoguard.com/logo-400.png
     headers:
       - "apikey: $SUPABASE_KEY"
 
   - name: File Storage
     slug: storage
     url: $SUPABASE_URL/storage/v1/object/public/org-logos/health.txt
+    icon: https://palmettoguard.com/logo-400.png
 
   - name: Integrations
     slug: integrations
     url: $SUPABASE_URL/functions/v1/health
+    icon: https://palmettoguard.com/logo-400.png
 
   - name: Documentation
     slug: docs
@@ -54,15 +58,4 @@ sites:
 status-website:
   cname: status.palmettoguard.com
   name: Palmetto Guard Status
-  introTitle: "Palmetto Guard system status"
-  introMessage: Live status of the services behind the Palmetto Guard apps. Checked every five minutes.
-  logoUrl: https://palmettoguard.com/logo-400.png
-  favicon: https://palmettoguard.com/logo-400.png
-  theme: light
-  navbar:
-    - title: Status
-      href: /
-    - title: palmettoguard.com
-      href: https://palmettoguard.com
-    - title: Documentation
-      href: https://palmettoguard.com/docs/
+  introTitle: "Palmetto Guard system
