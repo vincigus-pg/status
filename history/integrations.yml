@@ -1,7 +1,7 @@
 url: $SUPABASE_URL/functions/v1/health
 status: up
 code: 200
-responseTime: 162
-lastUpdated: 2026-12-21T05:25:02.919Z
+responseTime: 147
+lastUpdated: 2026-12-21T05:31:52.822Z
 startTime: 2026-12-21T02:59:39.379Z
 generator: Upptime <https://github.com/upptime/upptime>
