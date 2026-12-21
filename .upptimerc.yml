@@ -58,4 +58,15 @@ sites:
 status-website:
   cname: status.palmettoguard.com
   name: Palmetto Guard Status
-  introTitle: "Palmetto Guard system
+  introTitle: "Palmetto Guard system status"
+  introMessage: Live status of the services behind the Palmetto Guard apps. Checked every five minutes.
+  logoUrl: https://palmettoguard.com/logo-400.png
+  favicon: https://palmettoguard.com/logo-400.png
+  theme: light
+  navbar:
+    - title: Status
+      href: /
+    - title: palmettoguard.com
+      href: https://palmettoguard.com
+    - title: Documentation
+      href: https://palmettoguard.com/docs/
