@@ -22,13 +22,16 @@ skipHomepageUpdate: true
 assignees:
   - vincigus-pg
 
+# maxResponseTime: a check slower than 3 s shows as Degraded (yellow) instead of Up.
 sites:
   - name: Website
     slug: website
+    maxResponseTime: 3000
     url: https://palmettoguard.com
 
   - name: Sign-in & Accounts
     slug: sign-in
+    maxResponseTime: 3000
     url: $SUPABASE_URL/auth/v1/health
     icon: https://palmettoguard.com/logo-400.png
     headers:
@@ -36,6 +39,7 @@ sites:
 
   - name: App Data
     slug: app-data
+    maxResponseTime: 3000
     url: $SUPABASE_URL/rest/v1/rpc/status_health
     icon: https://palmettoguard.com/logo-400.png
     headers:
@@ -43,16 +47,19 @@ sites:
 
   - name: File Storage
     slug: storage
+    maxResponseTime: 3000
     url: $SUPABASE_URL/storage/v1/object/public/org-logos/health.txt
     icon: https://palmettoguard.com/logo-400.png
 
   - name: Integrations
     slug: integrations
+    maxResponseTime: 3000
     url: $SUPABASE_URL/functions/v1/health
     icon: https://palmettoguard.com/logo-400.png
 
   - name: Documentation
     slug: docs
+    maxResponseTime: 3000
     url: https://palmettoguard.com/docs/
 
 status-website:
