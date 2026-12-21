@@ -1,36 +1,75 @@
-<!DOCTYPE html> <html lang=en> <head> <meta charset=utf-8> <meta content="width=device-width,initial-scale=1" name=viewport> <meta content=#333333 name=theme-color> <base href=/ > <link href=manifest.json rel=manifest crossorigin=use-credentials> <script>__SAPPER__={baseUrl:"",preloaded:[void 0,{}]};if('serviceWorker' in navigator)navigator.serviceWorker.register('/service-worker.js');(function(){try{eval("async function x(){}");var main="/client/client.82359170.js"}catch(e){main="/client/legacy/client.e6d21f1b.js"};var s=document.createElement("script");try{new Function("if(0)import('')")();s.src=main;s.type="module";s.crossOrigin="use-credentials";}catch(e){s.src="/client/shimport@2.0.5.js";s.setAttribute("data-main",main);}document.head.appendChild(s);}());</script> <link href=client/client-31a52aa5.css rel=stylesheet><link href=client/createOctokit-a85f76c7.css rel=stylesheet><link href=client/index-b0b6455a.css rel=stylesheet> <title>Palmetto Guard Status</title><link href=https://status.palmettoguard.com/themes/light.css rel=stylesheet><link href=https://status.palmettoguard.com/global.css rel=stylesheet><link href=https://palmettoguard.com/logo-400.png rel=icon type=image/svg><link href=https://palmettoguard.com/logo-400.png rel=icon type=image/png><style>:root{--body-background-color:#eef3f9;--body-text-color:#0f1f2e;--card-background-color:#ffffff;--card-border-color:#d3ddea;--nav-background-color:#003366;--nav-border-bottom-color:#002347;--nav-current-border-bottom-color:#bfd5ea;--up-border-left-color:#127a4a;--tag-up-background-color:#127a4a;--submit-button-background-color:#12558f;--submit-button-border-color:#0d3f6d;--error-button-background-color:#12558f;--error-button-border-color:#0d3f6d}body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}nav{background:#036!important;border-bottom:1px solid #002347!important}nav .logo div,nav a{color:#fff!important}nav ul a{color:#bfd5ea!important}nav ul a:hover{color:#fff!important}nav .logo img{background:#fff;border-radius:8px;padding:3px}main h1,main h2{color:#0d2340}main .lead{color:#4c6172}main article{border-radius:12px;box-shadow:0 1px 2px rgba(13,35,64,.05),0 6px 20px -12px rgba(13,35,64,.2)}main a{color:#12558f}#sapper>footer{background:#036;color:#bfd5ea;opacity:1!important;padding:1.25rem 0}#sapper>footer a{color:#fff}main a[href*="github.com"]{display:none!important}main canvas{filter:hue-rotate(50deg) saturate(.75)}main article.graph{background-image:none!important}.pg-bars{margin-top:.75rem;position:relative;z-index:2}.pg-row{display:flex;gap:2px;height:28px}.pg-row span{flex:1;border-radius:2px}.pg-ok{background:#127a4a}.pg-minor{background:#f7b731}.pg-major{background:#eb3b5a}.pg-none{background:#d3ddea}.pg-cap{display:flex;justify-content:space-between;font-size:12px;color:#566b7d;margin-top:4px}#sapper{min-height:100vh;display:flex;flex-direction:column}#sapper>main{flex:1 0 auto;width:100%}#sapper>footer{margin-top:0!important}@media (max-width:640px){nav .container{flex-wrap:wrap!important;height:auto!important;padding:0 12px!important}nav ul{width:100%;display:flex;justify-content:space-between!important;overflow:visible!important;margin:0;padding:0}nav ul li{flex:0 0 auto}nav ul a{font-size:13px!important;padding:12px 4px!important}}</style><script>(function () {
-  var DAYS = 30, START = "2026-12-20";
+<!DOCTYPE html> <html lang=en> <head> <meta charset=utf-8> <meta content="width=device-width,initial-scale=1" name=viewport> <meta content=#333333 name=theme-color> <base href=/ > <link href=manifest.json rel=manifest crossorigin=use-credentials> <script>__SAPPER__={baseUrl:"",preloaded:[void 0,{}]};if('serviceWorker' in navigator)navigator.serviceWorker.register('/service-worker.js');(function(){try{eval("async function x(){}");var main="/client/client.50f22fbf.js"}catch(e){main="/client/legacy/client.60bbb762.js"};var s=document.createElement("script");try{new Function("if(0)import('')")();s.src=main;s.type="module";s.crossOrigin="use-credentials";}catch(e){s.src="/client/shimport@2.0.5.js";s.setAttribute("data-main",main);}document.head.appendChild(s);}());</script> <link href=client/client-31a52aa5.css rel=stylesheet><link href=client/createOctokit-a85f76c7.css rel=stylesheet><link href=client/index-b0b6455a.css rel=stylesheet> <title>Palmetto Guard Status</title><link href=https://status.palmettoguard.com/themes/light.css rel=stylesheet><link href=https://status.palmettoguard.com/global.css rel=stylesheet><link href=https://palmettoguard.com/logo-400.png rel=icon type=image/svg><link href=https://palmettoguard.com/logo-400.png rel=icon type=image/png><style>:root{--body-background-color:#eef3f9;--body-text-color:#0f1f2e;--card-background-color:#ffffff;--card-border-color:#d3ddea;--nav-background-color:#003366;--nav-border-bottom-color:#002347;--nav-current-border-bottom-color:#bfd5ea;--up-border-left-color:#127a4a;--tag-up-background-color:#127a4a;--submit-button-background-color:#12558f;--submit-button-border-color:#0d3f6d;--error-button-background-color:#12558f;--error-button-border-color:#0d3f6d}body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}nav{background:#036!important;border-bottom:1px solid #002347!important}nav .logo div,nav a{color:#fff!important}nav ul a{color:#bfd5ea!important}nav ul a:hover{color:#fff!important}nav .logo img{background:#fff;border-radius:8px;padding:3px}main h1,main h2{color:#0d2340}main .lead{color:#4c6172}main article{border-radius:12px;box-shadow:0 1px 2px rgba(13,35,64,.05),0 6px 20px -12px rgba(13,35,64,.2)}main a{color:#12558f}#sapper>footer{background:#036;color:#bfd5ea;opacity:1!important;padding:1.25rem 0}#sapper>footer a{color:#fff}main a[href*="github.com"]{display:none!important}main canvas{filter:hue-rotate(50deg) saturate(.75)}main article.graph{background-image:none!important}.pg-bars{margin-top:.75rem;position:relative;z-index:2}.pg-row{display:flex;gap:2px;height:28px}.pg-row span{flex:1;border-radius:2px}.pg-ok{background:#127a4a}.pg-minor{background:#f7b731}.pg-major{background:#eb3b5a}.pg-none{background:#d3ddea}.pg-cap{display:flex;justify-content:space-between;font-size:12px;color:#566b7d;margin-top:4px}.pg-row span{cursor:pointer}.pg-row span.pg-sel{outline:2px solid #0d2340;outline-offset:1px}.pg-sum{font-size:13px;color:#0f1f2e;margin-top:6px}#sapper{min-height:100vh;display:flex;flex-direction:column}#sapper>main{flex:1 0 auto;width:100%}#sapper>footer{margin-top:0!important}@media (max-width:640px){nav .container{flex-wrap:wrap!important;height:auto!important;padding:0 12px!important}nav ul{width:100%;display:flex;justify-content:space-between!important;overflow:visible!important;margin:0;padding:0}nav ul li{flex:0 0 auto}nav ul a{font-size:13px!important;padding:12px 4px!important}}</style><script>(function () {
+  var START = "2026-12-20";
   var SRC = "https://raw.githubusercontent.com/vincigus-pg/status/master/history/summary.json";
   var data = null, busy = false;
-  function day(d) { return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
-  function label(iso) { return new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" }); }
+  function iso(d) { return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
+  function addDays(d, n) { var x = new Date(d); x.setDate(x.getDate() + n); return x; }
+  function fmt(d) { return d.toLocaleDateString("en-US", { month: "short", day: "numeric" }); }
+  function range() {
+    var r = document.querySelector('main input[name="d"]:checked'), v = r ? r.value : "week";
+    return v === "day" ? "week" : v; /* 24h shows the 7-day row: data is per day, so one bar would look empty */
+  }
+  function buckets(r) {
+    var today = new Date(); today.setHours(12, 0, 0, 0);
+    var start = new Date(START + "T12:00:00");
+    var n = 7, size = 1, left;
+    if (r === "week") { n = 7; left = "7 days ago"; }
+    else if (r === "month") { n = 30; left = "30 days ago"; }
+    else if (r === "year") { n = 52; size = 7; left = "1 year ago"; }
+    else {
+      var days = Math.round((today - start) / 864e5) + 1;
+      if (days <= 90) { n = Math.max(days, 1); } else { size = 7; n = Math.ceil(days / 7); }
+      left = fmt(start);
+    }
+    var out = [];
+    for (var i = n - 1; i >= 0; i--) {
+      var last = addDays(today, -i * size), first = addDays(last, -(size - 1));
+      out.push({ first: first, last: last });
+    }
+    var phrase = r === "week" ? "in the last 7 days" : r === "month" ? "in the last 30 days" : r === "year" ? "in the last year" : "since " + fmt(start);
+    return { list: out, left: left, phrase: phrase };
+  }
+  function bar(down, b) {
+    var s = document.createElement("span"), m = 0, any = false;
+    for (var d = new Date(b.first); d <= b.last; d = addDays(d, 1)) {
+      if (iso(d) >= START) { any = true; m += down[iso(d)] || 0; }
+    }
+    var when = iso(b.first) === iso(b.last) ? fmt(b.last) : fmt(b.first) + " – " + fmt(b.last);
+    var tip;
+    if (!any) { s.className = "pg-none"; tip = when + ": not monitored yet"; }
+    else if (m === 0) { s.className = "pg-ok"; tip = when + ": no downtime"; }
+    else if (m < 30) { s.className = "pg-minor"; tip = when + ": " + m + " min down"; }
+    else { s.className = "pg-major"; tip = when + ": " + m + " min down"; }
+    s.title = tip; s.setAttribute("aria-label", tip); s.setAttribute("data-tip", tip);
+    return s;
+  }
   function draw() {
     if (!data) return;
-    var cards = document.querySelectorAll("main article.graph");
+    var r = range(), cards = document.querySelectorAll("main article.graph");
     for (var i = 0; i < cards.length; i++) {
-      var card = cards[i];
-      if (card.querySelector(".pg-bars")) continue;
+      var card = cards[i], old = card.querySelector(".pg-bars");
+      if (old && old.getAttribute("data-range") === r) continue;
       var a = card.querySelector('a[href*="/history/"]');
       if (!a) continue;
       var slug = a.getAttribute("href").split("/history/")[1].replace(/\/$/, "");
       var site = data.filter(function (s) { return s.slug === slug; })[0];
       if (!site) continue;
-      var down = site.dailyMinutesDown || {};
-      var wrap = document.createElement("div"); wrap.className = "pg-bars";
+      var down = site.dailyMinutesDown || {}, bk = buckets(r);
+      var wrap = document.createElement("div"); wrap.className = "pg-bars"; wrap.setAttribute("data-range", r);
       var row = document.createElement("div"); row.className = "pg-row";
-      var today = new Date();
-      for (var n = DAYS - 1; n >= 0; n--) {
-        var d = new Date(today); d.setDate(today.getDate() - n);
-        var iso = day(d), b = document.createElement("span"), m = down[iso] || 0, tip;
-        if (iso < START) { b.className = "pg-none"; tip = label(iso) + ": not monitored yet"; }
-        else if (m === 0) { b.className = "pg-ok"; tip = label(iso) + ": no downtime"; }
-        else if (m < 30) { b.className = "pg-minor"; tip = label(iso) + ": " + m + " min down"; }
-        else { b.className = "pg-major"; tip = label(iso) + ": " + m + " min down"; }
-        b.title = tip; b.setAttribute("aria-label", tip); row.appendChild(b);
+      var total = 0, daysDown = 0, today = new Date(), first = bk.list[0].first;
+      for (var d = new Date(first); iso(d) <= iso(today); d = addDays(d, 1)) {
+        var k = iso(d); if (k >= START && down[k]) { total += down[k]; daysDown++; }
       }
+      for (var j = 0; j < bk.list.length; j++) row.appendChild(bar(down, bk.list[j]));
       var cap = document.createElement("div"); cap.className = "pg-cap";
-      cap.innerHTML = "<span>" + DAYS + " days ago</span><span>Today</span>";
-      wrap.appendChild(row); wrap.appendChild(cap); card.appendChild(wrap);
+      cap.innerHTML = "<span>" + bk.left + "</span><span>Today</span>";
+      var sum = document.createElement("div"); sum.className = "pg-sum";
+      sum.textContent = total === 0 ? "No downtime " + bk.phrase
+        : daysDown + (daysDown === 1 ? " day" : " days") + " with downtime \u00b7 " + total + " min total " + bk.phrase;
+      sum.setAttribute("data-default", sum.textContent);
+      wrap.appendChild(row); wrap.appendChild(cap); wrap.appendChild(sum);
+      if (old) card.replaceChild(wrap, old); else card.appendChild(wrap);
     }
   }
   function load() {
@@ -39,9 +78,24 @@
     fetch(SRC + "?t=" + Date.now()).then(function (r) { return r.json(); })
       .then(function (j) { data = j; draw(); }).catch(function () { busy = false; });
   }
+  function reset() {
+    var all = document.querySelectorAll(".pg-sum");
+    for (var i = 0; i < all.length; i++) all[i].textContent = all[i].getAttribute("data-default");
+    var sel = document.querySelectorAll(".pg-row span.pg-sel");
+    for (var j = 0; j < sel.length; j++) sel[j].classList.remove("pg-sel");
+  }
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    if (t && t.parentNode && t.parentNode.className === "pg-row") {
+      e.preventDefault(); e.stopPropagation(); reset();
+      t.classList.add("pg-sel");
+      t.parentNode.parentNode.querySelector(".pg-sum").textContent = t.getAttribute("data-tip");
+    } else { reset(); }
+  }, true);
+  document.addEventListener("change", function (e) { if (e.target && e.target.name === "d") setTimeout(draw, 0); });
   new MutationObserver(load).observe(document.documentElement, { childList: true, subtree: true });
   load();
-})(); </script> <link href=/client/client.82359170.js rel=modulepreload as=script crossorigin=use-credentials><link href=/client/client-31a52aa5.css rel=preload as=style><link href=/client/index.74ea36c3.js rel=modulepreload as=script crossorigin=use-credentials><link href=/client/createOctokit.f4f6ab46.js rel=modulepreload as=script crossorigin=use-credentials><link href=/client/inject_styles.803b7e80.js rel=modulepreload as=script crossorigin=use-credentials><link href=/client/createOctokit-a85f76c7.css rel=preload as=style><link href=/client/index-b0b6455a.css rel=preload as=style></head> <body> <div id=sapper> <nav class=svelte-a08hsz><div class="svelte-a08hsz container"><div><a href=https://status.palmettoguard.com class="svelte-a08hsz logo"><img alt="" class=svelte-a08hsz src=https://palmettoguard.com/logo-400.png> <div>Palmetto Guard Status</div></a></div> <ul class=svelte-a08hsz><li><a href=/ class=svelte-a08hsz target=_self aria-current=page>Status</a> <li><a href=https://palmettoguard.com class=svelte-a08hsz target=_self>palmettoguard.com</a> <li><a href=https://palmettoguard.com/docs/ class=svelte-a08hsz target=_self>Documentation</a> <li><a href=https://palmettoguard.com/#contact class=svelte-a08hsz target=_self>Contact</a> </li> </ul></div> </nav> <main class=container> <header class=svelte-ngkazm><h1>Palmetto Guard system status</h1> <p class="svelte-ngkazm lead">Live status of the services behind the Palmetto Guard apps, checked automatically every few minutes. Planned maintenance is posted here in advance. For help, use the Contact link above.</header> <section class=svelte-8lnl4f><div class="svelte-68jxue loading"><svg class=svelte-68jxue height=38 stroke=#aaa width=38 xmlns=http://www.w3.org/2000/svg><g fill=none fill-rule=evenodd><g stroke-width=2 transform="translate(1 1)"><circle cx=18 cy=18 r=18 stroke-opacity=.5></circle><path d="M36 18c0-9.94-8.06-18-18-18"><animateTransform attributeName=transform dur=1s from="0 18 18" repeatCount=indefinite to="360 18 18" type=rotate></animateTransform></path></g></g></svg></div> </section> <section class=svelte-8lnl4f><div class="svelte-68jxue loading"><svg class=svelte-68jxue height=38 stroke=#aaa width=38 xmlns=http://www.w3.org/2000/svg><g fill=none fill-rule=evenodd><g stroke-width=2 transform="translate(1 1)"><circle cx=18 cy=18 r=18 stroke-opacity=.5></circle><path d="M36 18c0-9.94-8.06-18-18-18"><animateTransform attributeName=transform dur=1s from="0 18 18" repeatCount=indefinite to="360 18 18" type=rotate></animateTransform></path></g></g></svg></div> </section> <div class="svelte-fqsq6s f changed"><h2>Live Status</h2> <form class="svelte-fqsq6s f r"><div><input class=svelte-fqsq6s id=data_day name=d type=radio value=day><label class=svelte-fqsq6s for=data_day>24h</label></div> <div><input class=svelte-fqsq6s id=data_week name=d type=radio value=week checked><label class=svelte-fqsq6s for=data_week>7d</label></div> <div><input class=svelte-fqsq6s id=data_month name=d type=radio value=month><label class=svelte-fqsq6s for=data_month>30d</label></div> <div><input class=svelte-fqsq6s id=data_year name=d type=radio value=year><label class=svelte-fqsq6s for=data_year>1y</label></div> <div><input class=svelte-fqsq6s id=data_all name=d type=radio value=all><label class=svelte-fqsq6s for=data_all>all</label></div></form></div> <section class="svelte-fqsq6s live-status"><div class="svelte-68jxue loading"><svg class=svelte-68jxue height=38 stroke=#aaa width=38 xmlns=http://www.w3.org/2000/svg><g fill=none fill-rule=evenodd><g stroke-width=2 transform="translate(1 1)"><circle cx=18 cy=18 r=18 stroke-opacity=.5></circle><path d="M36 18c0-9.94-8.06-18-18-18"><animateTransform attributeName=transform dur=1s from="0 18 18" repeatCount=indefinite to="360 18 18" type=rotate></animateTransform></path></g></g></svg></div> </section> <section><div class="svelte-68jxue loading"><svg class=svelte-68jxue height=38 stroke=#aaa width=38 xmlns=http://www.w3.org/2000/svg><g fill=none fill-rule=evenodd><g stroke-width=2 transform="translate(1 1)"><circle cx=18 cy=18 r=18 stroke-opacity=.5></circle><path d="M36 18c0-9.94-8.06-18-18-18"><animateTransform attributeName=transform dur=1s from="0 18 18" repeatCount=indefinite to="360 18 18" type=rotate></animateTransform></path></g></g></svg></div> </section> <section><div class="svelte-68jxue loading"><svg class=svelte-68jxue height=38 stroke=#aaa width=38 xmlns=http://www.w3.org/2000/svg><g fill=none fill-rule=evenodd><g stroke-width=2 transform="translate(1 1)"><circle cx=18 cy=18 r=18 stroke-opacity=.5></circle><path d="M36 18c0-9.94-8.06-18-18-18"><animateTransform attributeName=transform dur=1s from="0 18 18" repeatCount=indefinite to="360 18 18" type=rotate></animateTransform></path></g></g></svg></div></section></main> <footer class=svelte-jbr799><p>© 2026 Palmetto Guard LLC · <a href=https://palmettoguard.com>palmettoguard.com</a></p> </footer></div> <script> try {
+})(); </script> <link href=/client/client.50f22fbf.js rel=modulepreload as=script crossorigin=use-credentials><link href=/client/client-31a52aa5.css rel=preload as=style><link href=/client/index.3e50a890.js rel=modulepreload as=script crossorigin=use-credentials><link href=/client/createOctokit.395d7b8e.js rel=modulepreload as=script crossorigin=use-credentials><link href=/client/inject_styles.803b7e80.js rel=modulepreload as=script crossorigin=use-credentials><link href=/client/createOctokit-a85f76c7.css rel=preload as=style><link href=/client/index-b0b6455a.css rel=preload as=style></head> <body> <div id=sapper> <nav class=svelte-a08hsz><div class="svelte-a08hsz container"><div><a href=https://status.palmettoguard.com class="svelte-a08hsz logo"><img alt="" class=svelte-a08hsz src=https://palmettoguard.com/logo-400.png> <div>Palmetto Guard Status</div></a></div> <ul class=svelte-a08hsz><li><a href=/ class=svelte-a08hsz target=_self aria-current=page>Status</a> <li><a href=https://palmettoguard.com class=svelte-a08hsz target=_self>palmettoguard.com</a> <li><a href=https://palmettoguard.com/docs/ class=svelte-a08hsz target=_self>Documentation</a> <li><a href=https://palmettoguard.com/#contact class=svelte-a08hsz target=_self>Contact</a> </li> </ul></div> </nav> <main class=container> <header class=svelte-ngkazm><h1>Palmetto Guard system status</h1> <p class="svelte-ngkazm lead">Live status of the services behind the Palmetto Guard apps, checked automatically every few minutes. Planned maintenance is posted here in advance. For help, use the Contact link above.</header> <section class=svelte-8lnl4f><div class="svelte-68jxue loading"><svg class=svelte-68jxue height=38 stroke=#aaa width=38 xmlns=http://www.w3.org/2000/svg><g fill=none fill-rule=evenodd><g stroke-width=2 transform="translate(1 1)"><circle cx=18 cy=18 r=18 stroke-opacity=.5></circle><path d="M36 18c0-9.94-8.06-18-18-18"><animateTransform attributeName=transform dur=1s from="0 18 18" repeatCount=indefinite to="360 18 18" type=rotate></animateTransform></path></g></g></svg></div> </section> <section class=svelte-8lnl4f><div class="svelte-68jxue loading"><svg class=svelte-68jxue height=38 stroke=#aaa width=38 xmlns=http://www.w3.org/2000/svg><g fill=none fill-rule=evenodd><g stroke-width=2 transform="translate(1 1)"><circle cx=18 cy=18 r=18 stroke-opacity=.5></circle><path d="M36 18c0-9.94-8.06-18-18-18"><animateTransform attributeName=transform dur=1s from="0 18 18" repeatCount=indefinite to="360 18 18" type=rotate></animateTransform></path></g></g></svg></div> </section> <div class="svelte-fqsq6s f changed"><h2>Live Status</h2> <form class="svelte-fqsq6s f r"><div><input class=svelte-fqsq6s id=data_day name=d type=radio value=day><label class=svelte-fqsq6s for=data_day>24h</label></div> <div><input class=svelte-fqsq6s id=data_week name=d type=radio value=week checked><label class=svelte-fqsq6s for=data_week>7d</label></div> <div><input class=svelte-fqsq6s id=data_month name=d type=radio value=month><label class=svelte-fqsq6s for=data_month>30d</label></div> <div><input class=svelte-fqsq6s id=data_year name=d type=radio value=year><label class=svelte-fqsq6s for=data_year>1y</label></div> <div><input class=svelte-fqsq6s id=data_all name=d type=radio value=all><label class=svelte-fqsq6s for=data_all>all</label></div></form></div> <section class="svelte-fqsq6s live-status"><div class="svelte-68jxue loading"><svg class=svelte-68jxue height=38 stroke=#aaa width=38 xmlns=http://www.w3.org/2000/svg><g fill=none fill-rule=evenodd><g stroke-width=2 transform="translate(1 1)"><circle cx=18 cy=18 r=18 stroke-opacity=.5></circle><path d="M36 18c0-9.94-8.06-18-18-18"><animateTransform attributeName=transform dur=1s from="0 18 18" repeatCount=indefinite to="360 18 18" type=rotate></animateTransform></path></g></g></svg></div> </section> <section><div class="svelte-68jxue loading"><svg class=svelte-68jxue height=38 stroke=#aaa width=38 xmlns=http://www.w3.org/2000/svg><g fill=none fill-rule=evenodd><g stroke-width=2 transform="translate(1 1)"><circle cx=18 cy=18 r=18 stroke-opacity=.5></circle><path d="M36 18c0-9.94-8.06-18-18-18"><animateTransform attributeName=transform dur=1s from="0 18 18" repeatCount=indefinite to="360 18 18" type=rotate></animateTransform></path></g></g></svg></div> </section> <section><div class="svelte-68jxue loading"><svg class=svelte-68jxue height=38 stroke=#aaa width=38 xmlns=http://www.w3.org/2000/svg><g fill=none fill-rule=evenodd><g stroke-width=2 transform="translate(1 1)"><circle cx=18 cy=18 r=18 stroke-opacity=.5></circle><path d="M36 18c0-9.94-8.06-18-18-18"><animateTransform attributeName=transform dur=1s from="0 18 18" repeatCount=indefinite to="360 18 18" type=rotate></animateTransform></path></g></g></svg></div></section></main> <footer class=svelte-jbr799><p>© 2026 Palmetto Guard LLC · <a href=https://palmettoguard.com>palmettoguard.com</a></p> </footer></div> <script> try {
         if (typeof window !== "undefined" && window.navigator && navigator.serviceWorker) {
           navigator.serviceWorker.getRegistrations().then(function (registrations) {
             for (let registration of registrations) {
