@@ -105,7 +105,7 @@ status-website:
     main canvas { filter: hue-rotate(50deg) saturate(.75); }
     /* Home cards: replace the unscaled sparkline with daily uptime bars (drawn by js below) */
     main article.graph { background-image: none !important; }
-    .pg-bars { margin-top: .75rem; }
+    .pg-bars { margin-top: .75rem; position: relative; z-index: 2; } /* sits above the card's click-anywhere link so hover tooltips work */
     .pg-row { display: flex; gap: 2px; height: 28px; }
     .pg-row span { flex: 1; border-radius: 2px; }
     .pg-ok { background: #127a4a; }
