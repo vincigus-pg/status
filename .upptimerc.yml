@@ -1,31 +1,68 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# Upptime config for status.palmettoguard.com
+# Lives in the vincigus-pg/status repo, NOT in the frontend repo.
+# $SUPABASE_URL and $SUPABASE_KEY are repo secrets (Settings → Secrets → Actions).
+# SUPABASE_KEY is the PUBLISHABLE key (sb_publishable_…). Never the secret key:
+# this repo is public.
+
+owner: vincigus-pg
+repo: status
+
+user-agent: palmetto-guard-status
+
+# Strict mode: the complete list of repo secrets Upptime may substitute.
+secrets:
+  - SUPABASE_URL
+  - SUPABASE_KEY
+
+# Don't let Upptime rewrite the repo's description/topics/homepage.
+skipDescriptionUpdate: true
+skipTopicsUpdate: true
+skipHomepageUpdate: true
+
+assignees:
+  - vincigus-pg
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Website
+    slug: website
+    url: https://palmettoguard.com
+
+  - name: Sign-in & Accounts
+    slug: sign-in
+    url: $SUPABASE_URL/auth/v1/health
+    headers:
+      - "apikey: $SUPABASE_KEY"
+
+  - name: App Data
+    slug: app-data
+    url: $SUPABASE_URL/rest/v1/rpc/status_health
+    headers:
+      - "apikey: $SUPABASE_KEY"
+
+  - name: File Storage
+    slug: storage
+    url: $SUPABASE_URL/storage/v1/object/public/org-logos/health.txt
+
+  - name: Integrations
+    slug: integrations
+    url: $SUPABASE_URL/functions/v1/health
+
+  - name: Documentation
+    slug: docs
+    url: https://palmettoguard.com/docs/
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.palmettoguard.com
+  name: Palmetto Guard Status
+  introTitle: "Palmetto Guard system status"
+  introMessage: Live status of the services behind the Palmetto Guard apps. Checked every five minutes.
+  logoUrl: https://palmettoguard.com/logo-400.png
+  favicon: https://palmettoguard.com/logo-400.png
+  theme: light
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+    - title: palmettoguard.com
+      href: https://palmettoguard.com
+    - title: Documentation
+      href: https://palmettoguard.com/docs/
