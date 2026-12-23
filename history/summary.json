@@ -58,18 +58,20 @@
     "url": "$SUPABASE_URL/storage/v1/object/public/org-logos/health.txt",
     "icon": "https://palmettoguard.com/logo-400.png",
     "slug": "storage",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 290,
-    "timeDay": 149,
-    "timeWeek": 290,
-    "timeMonth": 290,
-    "timeYear": 290,
-    "dailyMinutesDown": {}
+    "status": "up",
+    "uptime": "99.79%",
+    "uptimeDay": "99.59%",
+    "uptimeWeek": "99.79%",
+    "uptimeMonth": "99.79%",
+    "uptimeYear": "99.79%",
+    "time": 308,
+    "timeDay": 274,
+    "timeWeek": 308,
+    "timeMonth": 308,
+    "timeYear": 308,
+    "dailyMinutesDown": {
+      "2026-12-23": 6
+    }
   },
   {
     "name": "Integrations",
