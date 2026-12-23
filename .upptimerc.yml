@@ -22,6 +22,11 @@ skipHomepageUpdate: true
 assignees:
   - vincigus-pg
 
+# Every 5 minutes, offset to :02, :07, :12... to miss GitHub's busiest minutes.
+# Setup CI copies this into .github/workflows/uptime.yml. GitHub may still run it less often.
+workflowSchedule:
+  uptime: "2-59/5 * * * *"
+
 # maxResponseTime: a check slower than 3 s shows as Degraded (yellow) instead of Up.
 sites:
   - name: Website
@@ -68,7 +73,7 @@ status-website:
   cname: status.palmettoguard.com
   name: Palmetto Guard Status
   introTitle: "Palmetto Guard System Status"
-  introMessage: Live status of the services behind the Palmetto Guard apps, checked automatically every few minutes. Planned maintenance is posted here in advance. For help, use the Contact link above.
+  introMessage: Live status of the services behind the Palmetto Guard apps, checked automatically throughout the day. Planned maintenance is posted here in advance. For help, use the Contact link above.
   logoUrl: https://palmettoguard.com/logo-400.png
   favicon: https://palmettoguard.com/logo-400.png
   theme: light
@@ -102,7 +107,7 @@ status-website:
     #sapper > footer { background: #003366; color: #bfd5ea; opacity: 1 !important; padding: 1.25rem 0; }
     #sapper > footer a { color: #ffffff; }
     /* Hide "View and Subscribe on GitHub" on incident pages */
-    main a[href*="github.com"] { display: none !important; }
+    main a[href*="/issues/"]:not([href*="#issuecomment"]) { display: none !important; }
     /* Detail-page chart: tint Upptime's teal to the brand blue */
     main canvas { filter: hue-rotate(50deg) saturate(.75); }
     /* Home cards: replace the unscaled sparkline with daily uptime bars (drawn by js below) */
@@ -241,4 +246,5 @@ status-website:
 
 # Replaces the "This page is open source, powered by Upptime" footer.
 i18n:
+  incidentCommentSummary: "Posted at $DATE"
   footer: "© 2026 Palmetto Guard LLC · [palmettoguard.com](https://palmettoguard.com)"
