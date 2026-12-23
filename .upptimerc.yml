@@ -73,7 +73,7 @@ status-website:
   cname: status.palmettoguard.com
   name: Palmetto Guard Status
   introTitle: "Palmetto Guard System Status"
-  introMessage: Live status of the services behind the Palmetto Guard apps, checked automatically throughout the day. Planned maintenance is posted here in advance. For help, use the Contact link above.
+  introMessage: Live status of the services behind the Palmetto Guard apps, checked automatically every few minutes. Planned maintenance is posted here in advance. For help, use the Contact link above.
   logoUrl: https://palmettoguard.com/logo-400.png
   favicon: https://palmettoguard.com/logo-400.png
   theme: light
