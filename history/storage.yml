@@ -1,7 +1,7 @@
 url: $SUPABASE_URL/storage/v1/object/public/org-logos/health.txt
-status: down
-code: 400
-responseTime: 141
-lastUpdated: 2026-12-23T20:00:31.388Z
+status: up
+code: 200
+responseTime: 204
+lastUpdated: 2026-12-23T20:05:16.789Z
 startTime: 2026-12-21T02:59:25.462Z
 generator: Upptime <https://github.com/upptime/upptime>
