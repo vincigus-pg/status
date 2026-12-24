@@ -72,6 +72,9 @@ sites:
 status-website:
   cname: status.palmettoguard.com
   name: Palmetto Guard Status
+  metaTags:
+    - name: description
+      content: "Live status and uptime for the Palmetto Guard apps: sign-in, app data, file storage and integrations, checked every few minutes."
   introTitle: "Palmetto Guard System Status"
   introMessage: Live status of the services behind the Palmetto Guard apps, checked automatically every few minutes. Planned maintenance is posted here in advance. For help, use the Contact link above.
   logoUrl: https://palmettoguard.com/logo-400.png
